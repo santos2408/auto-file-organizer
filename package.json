@@ -1,0 +1,21 @@
+{
+  "name": "auto-file-organizer",
+  "version": "0.0.0",
+  "type": "module",
+  "description": "Automatize a organização de suas pastas locais com regras personalizadas e interface intuitiva.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/santos2408/auto-file-organizer.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/santos2408/auto-file-organizer/issues"
+  },
+  "homepage": "https://github.com/santos2408/auto-file-organizer#readme"
+}
