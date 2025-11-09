@@ -1,7 +1,5 @@
 import fs from "node:fs"
-import path from "node:path"
 import readline from "node:readline"
-import { fileURLToPath } from "node:url"
 
 const mapper = [
   {
