@@ -27,4 +27,10 @@ rl.question("Digite o diretório que deseja organizar: ", (target) => {
     fs.mkdirSync(`./${folderName}`)
     fs.renameSync(`./${file}`, `./${folderName}/${file}`)
   })
+
+  const filesWordSingularOrPlural = files.length > 1 ? "arquivos" : "arquivo"
+  const orderingWordSingularOrPlural = files.length > 1 ? "organizados" : "organizado"
+
+  console.log(`✅ ${files.length} ${filesWordSingularOrPlural} ${orderingWordSingularOrPlural}:`)
+  process.exit()
 })
