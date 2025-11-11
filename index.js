@@ -22,11 +22,15 @@ rl.question("Digite o diretório que deseja organizar: ", (target) => {
   const documentsExtensions = mapper[1].extensions
   let imagesCounter = 0
   let documentsCounter = 0
-  
+
   files.forEach((file) => {
     const last = file.lastIndexOf(".")
     const extension = file.slice(last)
-    const fileMap = mapper.find((item) => item.extensions.includes(extension))
+    const fileMap = mapper.find((item) => item.extensions.includes(extension))    
+    
+    if (!fileMap) {
+      return
+    }
 
     if (imagesExtensions.includes(extension)) {
       imagesCounter = imagesCounter + 1
@@ -36,14 +40,20 @@ rl.question("Digite o diretório que deseja organizar: ", (target) => {
       documentsCounter = documentsCounter + 1
     }
 
-    fs.mkdirSync(`./${fileMap.folder}`)
+    const files = fs.readdirSync(`./${fileMap.folder}`);
+
+    if (!files) {
+      fs.mkdirSync(`./${fileMap.folder}`)
+    }
+
     fs.renameSync(`./${file}`, `./${fileMap.folder}/${file}`)
   })
 
-  const filesWordSingularOrPlural = files.length > 1 ? "arquivos" : "arquivo"
-  const orderingWordSingularOrPlural = files.length > 1 ? "organizados" : "organizado"
+  const total = imagesCounter + documentsCounter
+  const filesWordSingularOrPlural = total > 1 ? "arquivos" : "arquivo"
+  const orderingWordSingularOrPlural = total > 1 ? "organizados" : "organizado"
 
-  console.log(`✅ ${files.length} ${filesWordSingularOrPlural} ${orderingWordSingularOrPlural}:`)
+  console.log(`✅ ${total} ${filesWordSingularOrPlural} ${orderingWordSingularOrPlural}:`)
   console.log(`-> Imagens: ${imagesCounter}`)
   console.log(`-> Documentos: ${documentsCounter}`)
 
