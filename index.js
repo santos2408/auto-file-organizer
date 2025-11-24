@@ -23,7 +23,8 @@ rl.question("Digite o diretório que deseja organizar: ", (target) => {
   let imagesCounter = 0;
   let documentsCounter = 0;
 
-  files.forEach((file, index) => {
+  for (const file of files) {
+    const index = files.indexOf(file);
     const last = file.lastIndexOf(".");
     const extension = file.slice(last);
     const fileMap = mapper.find((item) => item.extensions.includes(extension));
@@ -57,5 +58,5 @@ rl.question("Digite o diretório que deseja organizar: ", (target) => {
 
       process.exit();
     }
-  });
+  }
 });
