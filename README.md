@@ -66,6 +66,7 @@ Com ele, você pode **organizar seus arquivos automaticamente** com base em exte
 - [x] Criar CLI para mover arquivos
 - [x] Definir estrutura de logs
 - [x] Criar pasta "others" para extensões desconhecidas
+- [ ] - Refatorar função "mapper"
 - [ ] Implementar `config.json` com regras personalizadas
 - [ ] Adicionar flag `--dry-run`
 - [ ] Criar painel web com Express + EJS
