@@ -21,29 +21,32 @@ Com ele, você pode **organizar seus arquivos automaticamente** com base em exte
 
 ## 🧩 Tecnologias Utilizadas
 
-| Stack | Descrição |
-|-------|------------|
-| ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white) | Lógica principal e CLI |
-| ![Express](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge) | Servidor web na versão avançada |
-| ![EJS](https://img.shields.io/badge/EJS-100000?style=for-the-badge&logo=ejs&logoColor=white) | Renderização da interface |
-| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) | Linguagem principal |
-| ![Nodemon](https://img.shields.io/badge/Nodemon-76D04B?style=for-the-badge&logo=nodemon&logoColor=white) | Desenvolvimento local |
+| Stack                                                                                                             | Descrição                       |
+| ----------------------------------------------------------------------------------------------------------------- | ------------------------------- |
+| ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)          | Lógica principal e CLI          |
+| ![Express](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)                                    | Servidor web na versão avançada |
+| ![EJS](https://img.shields.io/badge/EJS-100000?style=for-the-badge&logo=ejs&logoColor=white)                      | Renderização da interface       |
+| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) | Linguagem principal             |
+| ![Nodemon](https://img.shields.io/badge/Nodemon-76D04B?style=for-the-badge&logo=nodemon&logoColor=white)          | Desenvolvimento local           |
 
 ---
 
 ## 📦 Estrutura de Versões
 
 ### 🧰 Versão Inicial (v1.0.0)
+
 - CLI simples para organizar arquivos por extensão.
 - Movimenta arquivos automaticamente.
 - Interface de linha de comando intuitiva.
 
 ### ⚙️ Versão Intermediária (v2.0.0)
+
 - Suporte a `config.json` para personalizar regras.
 - Logs detalhados de movimentação.
 - Flag `--dry-run` para simulações sem execução real.
 
 ### 🌐 Versão Avançada (v3.0.0)
+
 - Interface web (Express + EJS).
 - Upload e organização manual.
 - Integração com Google Drive / Dropbox.
@@ -62,6 +65,7 @@ Com ele, você pode **organizar seus arquivos automaticamente** com base em exte
 
 - [x] Criar CLI para mover arquivos
 - [x] Definir estrutura de logs
+- [x] Criar pasta "others" para extensões desconhecidas
 - [ ] Implementar `config.json` com regras personalizadas
 - [ ] Adicionar flag `--dry-run`
 - [ ] Criar painel web com Express + EJS
@@ -80,7 +84,6 @@ Com ele, você pode **organizar seus arquivos automaticamente** com base em exte
 
 ---
 
-
 ## 🧰 Como Executar Localmente
 
 ```bash
@@ -95,3 +98,4 @@ npm install
 
 # Execute o script
 node index.js
+```
