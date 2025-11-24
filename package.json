@@ -5,6 +5,8 @@
   "description": "Automatize a organização de suas pastas locais com regras personalizadas e interface intuitiva.",
   "main": "index.js",
   "scripts": {
+    "start": "node index.js",
+    "start:debug": "node index.js --inspect",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -17,5 +19,8 @@
   "bugs": {
     "url": "https://github.com/santos2408/auto-file-organizer/issues"
   },
-  "homepage": "https://github.com/santos2408/auto-file-organizer#readme"
+  "homepage": "https://github.com/santos2408/auto-file-organizer#readme",
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  }
 }
