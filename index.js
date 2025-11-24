@@ -38,26 +38,24 @@ rl.question("Digite o diretório que deseja organizar: ", (target) => {
       documentsCounter = documentsCounter + 1;
     }
 
-    fs.readdir(`./${fileMap.folder}`, (err, _) => {
-      if (err) {
-        fs.mkdirSync(`./${fileMap.folder}`, { recursive: true });
-      }
+    if (!fs.existsSync(`./${fileMap.folder}`)) {
+      fs.mkdirSync(`./${fileMap.folder}`);
+    }
 
-      fs.renameSync(`./${file}`, `./${fileMap.folder}/${file}`);
+    fs.renameSync(`./${file}`, `./${fileMap.folder}/${file}`);
 
-      const isLastFile = files.length - 1 === index;
+    const isLastFile = files.length - 1 === index;
 
-      if (isLastFile) {
-        const total = imagesCounter + documentsCounter;
-        const filesWordSingularOrPlural = total > 1 ? "arquivos" : "arquivo";
-        const orderingWordSingularOrPlural = total > 1 ? "organizados" : "organizado";
+    if (isLastFile) {
+      const total = imagesCounter + documentsCounter;
+      const filesWordSingularOrPlural = total > 1 ? "arquivos" : "arquivo";
+      const orderingWordSingularOrPlural = total > 1 ? "organizados" : "organizado";
 
-        console.log(`✅ ${total} ${filesWordSingularOrPlural} ${orderingWordSingularOrPlural}:`);
-        console.log(`-> Imagens: ${imagesCounter}`);
-        console.log(`-> Documentos: ${documentsCounter}`);
+      console.log(`✅ ${total} ${filesWordSingularOrPlural} ${orderingWordSingularOrPlural}:`);
+      console.log(`-> Imagens: ${imagesCounter}`);
+      console.log(`-> Documentos: ${documentsCounter}`);
 
-        process.exit();
-      }
-    });
+      process.exit();
+    }
   });
 });
